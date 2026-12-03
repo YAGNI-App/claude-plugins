@@ -1,0 +1,15 @@
+{
+  "name": "yagni-app",
+  "owner": {
+    "name": "YAGNI",
+    "url": "https://yagni.app"
+  },
+  "description": "YAGNI's plugins for Claude Code: hand work to a yak and follow it to the pull request.",
+  "plugins": [
+    {
+      "name": "yagni",
+      "source": "./plugins/yagni",
+      "description": "Hand work from your chat to a YAGNI yak and follow it to the pull request."
+    }
+  ]
+}

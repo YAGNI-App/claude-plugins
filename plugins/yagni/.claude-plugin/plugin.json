@@ -1,0 +1,20 @@
+{
+  "name": "yagni",
+  "version": "0.1.0",
+  "description": "Hand work from your chat to a YAGNI yak and follow it to the pull request.",
+  "author": {
+    "name": "YAGNI",
+    "url": "https://yagni.app"
+  },
+  "homepage": "https://yagni.app",
+  "userConfig": {
+    "yagni_token": {
+      "type": "string",
+      "title": "YAGNI access token",
+      "description": "Create one at https://yagni.app/settings/access-tokens in the workspace your yaks live in. Stored in your system's secure storage.",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "privacyPolicyUrl": "https://yagni.app/privacy"
+}
