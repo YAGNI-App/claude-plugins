@@ -26,6 +26,16 @@ You also need Linear or Jira connected in Claude Code: a yak takes a Linear or J
 | "approve the plan" | Only when you ask: Go, split or send back the yak's plan. Works where your workspace has answering from Claude Code turned on (ask YAGNI); otherwise answer on the yak's page. |
 | `/yagni:setup` | Checks the connection, the token, a yak for this repo and a tracker. |
 
+## What it sends, and where
+
+The plugin runs no code of its own: it is three skills and a connection to YAGNI's MCP server at `https://yagni.app/mcp`.
+
+- **To YAGNI** (`yagni.app`), with your access token in the `Authorization` header: the tracker key of the ticket you hand off, the yak it goes to, and, when you ask, your answer to a yak's plan. Status questions read the ticket back from YAGNI.
+- **To your Linear or Jira**, through the tracker tools you already have in Claude Code: the ticket's title and body (context, plan, acceptance criteria, out of scope, and the repository from `git remote get-url origin`).
+- Nothing else leaves your machine, and the plugin reads no credentials from your environment. The token is kept in your system's secure storage.
+
+What YAGNI keeps and for how long: https://yagni.app/privacy.
+
 ## Change the token
 
 ```text
