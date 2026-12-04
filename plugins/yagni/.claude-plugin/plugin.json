@@ -1,6 +1,7 @@
 {
   "name": "yagni",
-  "version": "0.1.5",
+  "displayName": "YAGNI",
+  "version": "0.1.6",
   "description": "Hand work from your chat to a YAGNI yak and follow it to the pull request.",
   "author": {
     "name": "YAGNI",
@@ -17,5 +18,18 @@
       "sensitive": true
     }
   },
-  "privacyPolicyUrl": "https://yagni.app/privacy"
+  "privacyPolicyUrl": "https://yagni.app/privacy",
+  "keywords": [
+    "yagni",
+    "yak",
+    "coding-agent",
+    "pull-requests",
+    "delegation",
+    "linear",
+    "jira"
+  ],
+  "repository": "https://github.com/YAGNI-App/claude-plugins",
+  "documentationUrl": "https://github.com/YAGNI-App/claude-plugins#readme",
+  "supportUrl": "mailto:support@yagni.app",
+  "termsOfServiceUrl": "https://yagni.app/terms"
 }
