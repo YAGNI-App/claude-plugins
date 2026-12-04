@@ -1,5 +1,5 @@
 ---
-name: setup
+name: yagni-setup
 description: Check that Claude Code can work with YAGNI's yaks and fix what's missing — the YAGNI connection, the access token, a yak for this repo, and a Linear or Jira connection. Use when the user says "set up YAGNI", "connect my yak", "is YAGNI working?", or when another YAGNI skill finds the yagni tools missing.
 ---
 
@@ -8,7 +8,7 @@ description: Check that Claude Code can work with YAGNI's yaks and fix what's mi
 Go through these in order and stop at the first one that fails, with the fix for it.
 
 1. **The YAGNI connection.** Are the `yagni` MCP tools (`list_yaks`, `give_ticket`, `get_ticket`) available?
-   - No: the token was probably not entered at install, or Claude Code was not restarted after it. Tell the user to run `/plugin configure yagni@yagni-app`, paste a token from https://yagni.app/settings/you, and restart Claude Code.
+   - No: the token was probably not entered at install, or Claude Code was not restarted after it. Tell the user to run `/plugin configure yagni@yagni-app`, paste a token from https://yagni.app/settings/you, restart Claude Code, and run `/yagni-setup` again.
    - Never ask the user to paste the token into this chat, and never write it into a file.
 2. **The token works.** Call `list_yaks`.
    - Unauthorized: the token was revoked or belongs to another environment. Same fix as step 1, with a new token.

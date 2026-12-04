@@ -1,11 +1,11 @@
 ---
-name: status
+name: yagni-status
 description: Show how a ticket handed to a YAGNI yak is doing — its plan, build, spend, why it stopped, and its pull request. Use when the user asks "how's YAG-123?", "is the PR up?", "what is the yak doing?", "did the yak finish?", or wants to approve or send back a yak's plan.
 ---
 
 # A yak's ticket: status
 
-Needs the `yagni` MCP tools (`get_ticket`, `list_tickets`). If they are missing, run the setup skill instead and stop.
+Needs the `yagni` MCP tools (`get_ticket`, `list_tickets`). If they are missing, run `/yagni-setup` instead and stop.
 
 ## Read it
 

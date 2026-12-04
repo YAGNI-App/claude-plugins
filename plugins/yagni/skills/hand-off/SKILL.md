@@ -1,5 +1,5 @@
 ---
-name: hand-off
+name: yagni-start
 description: Hand work agreed in this chat to a YAGNI yak, which plans it, builds it in its own sandbox and opens the pull request. Use when the user says "hand this to YAGNI", "give this to the yak", "let the yak do it", "ship this with YAGNI", or names a ticket to give to a yak.
 ---
 
@@ -7,7 +7,7 @@ description: Hand work agreed in this chat to a YAGNI yak, which plans it, build
 
 You and the user have agreed what to build. A YAGNI yak does the build on YAGNI's machines and opens the PR, so the user keeps working here. Your job: package the work, hand it over, give back an id, and stop.
 
-Needs the `yagni` MCP tools (`list_yaks`, `give_ticket`). If they are missing, run the setup skill instead and stop.
+Needs the `yagni` MCP tools (`list_yaks`, `give_ticket`). If they are missing, run `/yagni-setup` instead and stop.
 
 ## 1. Package the work
 
