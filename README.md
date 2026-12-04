@@ -4,7 +4,7 @@ Plan with Claude Code as usual. When the work is clear, say "hand this to YAGNI"
 
 ## Install
 
-1. Create an access token at https://yagni.app/settings/access-tokens, in the workspace your yaks live in.
+1. Create an access token under Settings › You › Access tokens (https://yagni.app/settings/you), in the workspace your yaks live in.
 2. In Claude Code:
 
    ```text
