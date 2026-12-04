@@ -2,7 +2,7 @@
   "mcpServers": {
     "yagni": {
       "type": "http",
-      "url": "https://yagni.app/mcp",
+      "url": "https://yagni.app/mcp?client=claude-code-plugin",
       "headers": {
         "Authorization": "Bearer ${user_config.yagni_token}"
       }

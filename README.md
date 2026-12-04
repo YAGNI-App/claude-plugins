@@ -12,7 +12,7 @@ Plan with Claude Code as usual. When the work is clear, say "hand this to YAGNI"
    /plugin install yagni@yagni-app
    ```
 
-   Paste the token when asked. It is kept in your system's secure storage.
+   Paste the token when asked. It is kept in your system's secure storage. If you were not asked (the Claude desktop app does not ask), run `claude` in a terminal and set it there with `/plugin configure yagni@yagni-app`.
 3. Restart Claude Code, then run `/yagni-setup` to check everything is connected.
 
 You also need Linear or Jira connected in Claude Code: a yak takes a Linear or Jira ticket.
@@ -28,7 +28,7 @@ You also need Linear or Jira connected in Claude Code: a yak takes a Linear or J
 
 ## What it sends, and where
 
-The plugin runs no code of its own: it is three skills and a connection to YAGNI's MCP server at `https://yagni.app/mcp`.
+The plugin runs no code of its own: it is three skills and a connection to YAGNI's MCP server at `https://yagni.app/mcp?client=claude-code-plugin`. The query string keeps Claude Code from mistaking it for the YAGNI connector on claude.ai, which has a different set of tools.
 
 - **To YAGNI** (`yagni.app`), with your access token in the `Authorization` header: the tracker key of the ticket you hand off, the yak it goes to, and, when you ask, your answer to a yak's plan. Status questions read the ticket back from YAGNI.
 - **To your Linear or Jira**, through the tracker tools you already have in Claude Code: the ticket's title and body (context, plan, acceptance criteria, out of scope, and the repository from `git remote get-url origin`).
@@ -41,6 +41,8 @@ What YAGNI keeps and for how long: https://yagni.app/privacy.
 ```text
 /plugin configure yagni@yagni-app
 ```
+
+Run it in Claude Code in a terminal. In the Claude desktop app this command opens the connectors window instead.
 
 ---
 

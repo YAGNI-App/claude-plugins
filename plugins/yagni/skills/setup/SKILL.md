@@ -9,6 +9,7 @@ Go through these in order and stop at the first one that fails, with the fix for
 
 1. **The YAGNI connection.** Are the `yagni` MCP tools (`list_yaks`, `give_ticket`, `get_ticket`) available?
    - No: the token was probably not entered at install, or Claude Code was not restarted after it. Tell the user to run `/plugin configure yagni@yagni-app`, paste a token from https://yagni.app/settings/you, restart Claude Code, and run `/yagni-setup` again.
+   - In the Claude desktop app, `/plugin configure` opens the connectors window, so tell the user to run `claude` in a terminal and run `/plugin configure yagni@yagni-app` there. The token is then saved for the desktop app too.
    - Never ask the user to paste the token into this chat, and never write it into a file.
 2. **The token works.** Call `list_yaks`.
    - Unauthorized: the token was revoked or belongs to another environment. Same fix as step 1, with a new token.
